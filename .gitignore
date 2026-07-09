@@ -1,0 +1,33 @@
+# --- OS / editor junk ---
+.DS_Store
+*~
+__pycache__/
+*.pyc
+
+# --- AMBER / rescoring intermediates ---
+*.rst7
+*.prmtop
+*.parm7
+*.nc
+*.mdout
+*.mdinfo
+*.out
+opt1*/
+_pipeline_*/
+
+# --- docking / structures / trajectories ---
+*.pdb
+*.pdbqt
+*.mol2
+*.dlg
+concat*.pdb
+
+# --- generated tables ---
+fnat_all.txt
+rmsd_*.txt
+sorted_*.txt
+merged_rmsds*.tsv
+population*.txt
+
+# keep committed VMD templates:
+!*.tcl
